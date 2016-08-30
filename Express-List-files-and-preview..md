@@ -1,4 +1,6 @@
-`var dropbox = require('node-dropbox');`
+```javascript
+var dropbox = require('node-dropbox');
+```
 <br>Below code will list files of specific folder.
 ```javascript
 app.get("/api/dropbox/files/:path", function(req, res) {
