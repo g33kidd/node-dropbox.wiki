@@ -12,8 +12,8 @@ app.get("/api/dropbox/files/:path", function(req, res) {
 ```
 <br>Below code will preview an image from dropbox.
 ```javascript
-app.get('/api/dropbox/image/:path', function(req, res){
+app.get('/api/dropbox/image/*', function(req, res){
 	var api = dropbox.api(req.user.dropbox.access_token);
-	api.getFilePipe('/'+req.params.path).pipe(res);
+	api.getFilePipe('/'+req.params['0']).pipe(res);
 });
 ```
